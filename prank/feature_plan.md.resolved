@@ -1,0 +1,66 @@
+# Floppy Dost — Feature Implementation Plan
+
+## Features to Implement (7 total)
+
+### 1. ✅ Respawn System (Coin Continue)
+- After death, show "Continue?" overlay with cost (100🪙 first, +150 each: 100→250→400→550...)
+- 3-second countdown timer to decide
+- If player pays, bird resets position, pipes stay, score continues
+- If timer runs out or player skips → normal game over
+- **Priority: HIGH** (affects game flow, must be done first)
+
+### 2. 👻 Ghost Mode
+- Record bird Y positions every frame during best run
+- On next game, render a transparent ghost bird following the recorded path
+- Ghost disappears when it would have died
+- Store ghost data in localStorage
+- **Priority: MEDIUM**
+
+### 3. ✅ Multiple Game Modes
+- **Endless** (current, default)
+- **Time Attack** — 30-second timer, pipes move 2x speed, score as many as possible
+- **Reverse Gravity** — Bird falls UP, tap to go DOWN
+- **Drunk Mode** — Controls randomly invert every 5 seconds
+- Mode selector on menu screen
+- **Priority: MEDIUM**
+
+### 4. 📊 Stats Dashboard
+- Track: total games, total deaths, avg score, best combo, total coins earned, time played
+- Beautiful modal with animated counters
+- Accessible from menu screen
+- Store in localStorage/user data
+- **Priority: LOW**
+
+### 5. 🎬 Death Replay
+- Buffer last 2 seconds of bird positions
+- On death, replay the final moment in slow-motion (0.3x speed)
+- Zoom into crash point
+- Dramatic screen shake
+- **Priority: LOW**
+
+### 6. ✅ PWA Install Banner
+- Custom "Add to Home Screen" banner
+- Shows after 2nd visit (not first)
+- Dismissible, remembers dismissal
+- Uses `beforeinstallprompt` event
+- **Priority: HIGH** (simple, high impact)
+
+### 7. 🎰 Lucky Spin Wheel
+- Daily free spin (1 per day)
+- Canvas-drawn animated wheel with segments
+- Rewards: 10/25/50/100/200 coins, mystery box, rare item
+- Spin animation with easing
+- Accessible from menu screen
+- **Priority: MEDIUM**
+
+## Implementation Order
+1. **Respawn System** — Core gameplay change
+2. **PWA Install Banner** — Quick win
+3. **Lucky Spin Wheel** — Engagement
+4. **Game Modes** — Content
+5. **Ghost Mode** — Polish
+6. **Stats Dashboard** — Data
+7. **Death Replay** — Visual polish
+
+> [!NOTE]
+> Each feature will be implemented one at a time to keep changes manageable.

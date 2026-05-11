@@ -1,0 +1,22 @@
+{
+  "name": "Floppy Dost",
+  "short_name": "Floppy Dost",
+  "description": "The ultimate prank game! Upload your friend's face and make them fly!",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c0e1a",
+  "theme_color": "#0c0e1a",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
